@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hilaac Partners Group | Multi-Sector Project Development &amp; Consultancy</title>
+  <meta name="description" content="HILAAC PARTNERS GROUP provides project development, engineering, procurement, implementation and consultancy services across multiple sectors." />
+  <meta name="keywords" content="Hilaac Partners Group, Somalia business consulting, investment connections Somalia, business licensing Mogadishu, government relations Somalia, document authentication Somalia, business marketing Somalia" />
+  <meta name="author" content="Hilaac Partners Group" />
+  <meta name="theme-color" content="#0B2545" />
+
+  <!-- Open Graph / WhatsApp / LinkedIn Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Hilaac Partners Group | Multi-Sector Project Development &amp; Consultancy" />
+  <meta property="og:description" content="Connecting businesses, investors, and institutions across Somalia through strategic marketing, investment advisory, government relations, licensing, legal facilitation, and training." />
+  <meta property="og:image" content="assets/hero-skyline.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Hilaac Partners Group | Multi-Sector Project Development" />
+  <meta name="twitter:description" content="Engineering, procurement, project implementation, facilities, technology and consultancy solutions." />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Google Fonts: Playfair Display + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip_link">Skip to main content</a>
+
+  <!-- ======================== NAVIGATION ======================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Hilaac Partners Group Home">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="60" height="60" rx="12" fill="#0B2545" stroke="#38BDF8" stroke-width="2"/>
+          <path d="M32 10L34.3 17.7L42 20L34.3 22.3L32 30L29.7 22.3L22 20L29.7 17.7L32 10Z" fill="#38BDF8"/>
+          <path d="M18 30V50H23.5V41.8H40.5V50H46V30H40.5V37.2H23.5V30H18Z" fill="#FFFFFF"/>
+          <rect x="23.5" y="37.2" width="17" height="4.6" fill="#0EA5E9"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">HILAAC</span>
+          <span class="brand-sub">PARTNERS GROUP</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active" data-i18n="nav_home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-i18n="nav_about">About</a></li>
+          <li><a href="#services" class="nav-link" data-i18n="nav_services">Services</a></li>
+          <li><a href="#why-choose-us" class="nav-link" data-i18n="nav_why">Why Choose Us</a></li>
+          <li><a href="#contact" class="nav-link" data-i18n="nav_contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Select language">
+          <button type="button" class="lang-btn active" data-lang="en" aria-label="English" aria-pressed="true" title="English">
+            <svg class="lang-flag" viewBox="0 0 20 14" aria-hidden="true">
+              <rect width="20" height="14" rx="2" fill="#012169"/>
+              <path d="M0 0l20 14M20 0L0 14" stroke="#fff" stroke-width="3"/>
+              <path d="M0 0l20 14M20 0L0 14" stroke="#C8102E" stroke-width="1"/>
+              <path d="M10 0v14M0 7h20" stroke="#fff" stroke-width="4"/>
+              <path d="M10 0v14M0 7h20" stroke="#C8102E" stroke-width="2"/>
+            </svg>
+          </button>
+          <button type="button" class="lang-btn" data-lang="so" aria-label="Af-Soomaali" aria-pressed="false" title="Af-Soomaali">
+            <svg class="lang-flag" viewBox="0 0 20 14" aria-hidden="true">
+              <rect width="20" height="14" rx="2" fill="#4189DD"/>
+              <path d="M10 2.6l1 3h3.2l-2.6 1.9 1 3.1-2.6-1.9-2.6 1.9 1-3.1-2.6-1.9H9l1-3z" fill="#fff"/>
+            </svg>
+          </button>
+        </div>
+        <a href="#contact" class="btn btn-gold btn-sm" data-i18n="nav_cta">Schedule Consultation</a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-backdrop" id="mobileBackdrop" hidden></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation" hidden>
+    <div class="drawer-header">
+      <div class="brand-text">
+        <span class="brand-name">HILAAC</span>
+        <span class="brand-sub">PARTNERS GROUP</span>
+      </div>
+      <button class="drawer-close" id="drawerClose" type="button" aria-label="Close menu">&times;</button>
+    </div>
+    <div class="drawer-lang">
+      <span class="drawer-lang-label" data-i18n="lang_label">Language</span>
+      <div class="lang-switch" role="group" aria-label="Select language">
+        <button type="button" class="lang-btn active" data-lang="en" aria-label="English" aria-pressed="true" title="English">
+          <svg class="lang-flag" viewBox="0 0 20 14" aria-hidden="true">
+            <rect width="20" height="14" rx="2" fill="#012169"/>
+            <path d="M0 0l20 14M20 0L0 14" stroke="#fff" stroke-width="3"/>
+            <path d="M0 0l20 14M20 0L0 14" stroke="#C8102E" stroke-width="1"/>
+            <path d="M10 0v14M0 7h20" stroke="#fff" stroke-width="4"/>
+            <path d="M10 0v14M0 7h20" stroke="#C8102E" stroke-width="2"/>
+          </svg>
+        </button>
+        <button type="button" class="lang-btn" data-lang="so" aria-label="Af-Soomaali" aria-pressed="false" title="Af-Soomaali">
+          <svg class="lang-flag" viewBox="0 0 20 14" aria-hidden="true">
+            <rect width="20" height="14" rx="2" fill="#4189DD"/>
+            <path d="M10 2.6l1 3h3.2l-2.6 1.9 1 3.1-2.6-1.9-2.6 1.9 1-3.1-2.6-1.9H9l1-3z" fill="#fff"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <ul class="mobile-links">
+      <li><a href="#home" class="mobile-link" data-i18n="nav_home">Home</a></li>
+      <li><a href="#about" class="mobile-link" data-i18n="nav_about">About</a></li>
+      <li><a href="#services" class="mobile-link" data-i18n="nav_services">Services</a></li>
+      <li><a href="#why-choose-us" class="mobile-link" data-i18n="nav_why">Why Choose Us</a></li>
+      <li><a href="#contact" class="mobile-link" data-i18n="nav_contact">Contact</a></li>
+    </ul>
+    <div class="drawer-footer">
+      <a href="#contact" class="btn btn-gold btn-block mobile-link" data-i18n="nav_cta">Schedule Consultation</a>
+      <p class="drawer-location" data-i18n="drawer_location">Project Development &bull; Engineering &bull; Consultancy</p>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- ======================== HOME / HERO ======================== -->
+    <section id="home" class="hero">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/hero-skyline.jpg" alt="" class="hero-img" />
+        <div class="hero-overlay"></div>
+        <div class="hero-grid-accent"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <div class="eyebrow eyebrow-light reveal">
+            <span class="eyebrow-line"></span>
+            <span data-i18n="hero_eyebrow">            Multi-Sector Project Development &amp; Consultancy</span>
+          </div>
+
+          <h1 class="hero-title reveal" data-i18n-html="hero_title">
+            Delivering Integrated Projects <em>That Create Lasting Value.</em>
+          </h1>
+
+          <p class="hero-lead reveal" data-i18n="hero_lead">
+            HILAAC PARTNERS GROUP supports government institutions, businesses and private clients across planning, engineering, procurement, implementation, operations and maintenance.
+          </p>
+
+          <div class="hero-cta-group reveal">
+            <a href="#services" class="btn btn-gold btn-lg">
+              <span data-i18n="hero_cta_primary">Explore Our Services</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.167 10h11.666m0 0L10.833 5m5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="#contact" class="btn btn-outline-light btn-lg" data-i18n="hero_cta_secondary">Speak With an Advisor</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Executive Pillars Bar -->
+      <div class="hero-pillars">
+        <div class="container hero-pillars-grid">
+          <div class="pillar-item">
+            <span class="pillar-value" data-i18n="pillar_1_val">10</span>
+            <span class="pillar-label" data-i18n="pillar_1_lbl">Integrated Project &amp; Consultancy Practices</span>
+          </div>
+          <div class="pillar-item">
+            <span class="pillar-value" data-i18n="pillar_2_val">Public &amp; Private</span>
+            <span class="pillar-label" data-i18n="pillar_2_lbl">Serving Institutions, Businesses &amp; Communities</span>
+          </div>
+          <div class="pillar-item">
+            <span class="pillar-value" data-i18n="pillar_3_val">End-to-End</span>
+            <span class="pillar-label" data-i18n="pillar_3_lbl">From Planning &amp; Design to Operations &amp; Maintenance</span>
+          </div>
+          <div class="pillar-item">
+            <span class="pillar-value" data-i18n="pillar_4_val">Multi-Sector</span>
+            <span class="pillar-label" data-i18n="pillar_4_lbl">Practical Expertise Aligned With Sustainable Delivery</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== ABOUT ======================== -->
+    <section id="about" class="section section-white">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-media reveal">
+            <div class="media-frame">
+              <img src="assets/about-boardroom.jpg" alt="Hilaac Partners Group executives advising clients in a modern coastal boardroom" loading="lazy" />
+              <div class="media-gold-corner" aria-hidden="true"></div>
+            </div>
+            <div class="about-callout-card">
+              <span class="callout-kicker" data-i18n="about_callout_kicker">Our Name &amp; Purpose</span>
+              <p class="callout-text" data-i18n-html="about_callout_text"><strong>Hilaac</strong> represents a clear horizon &mdash; illuminating practical pathways for institutions, businesses and communities.</p>
+            </div>
+          </div>
+
+          <div class="about-content reveal">
+            <div class="eyebrow">
+              <span class="eyebrow-line"></span>
+              <span data-i18n="about_eyebrow">About Hilaac Partners Group</span>
+            </div>
+
+            <h2 class="section-title" data-i18n="about_title">A Multi-Sector Partner for Projects That Create Lasting Value</h2>
+
+            <p class="section-lead" data-i18n="about_lead">
+              Effective projects require more than isolated expertise &mdash; they demand coordinated planning, reliable delivery and accountable long-term support.
+            </p>
+
+            <p class="body-text" data-i18n-html="about_body">
+              <strong>HILAAC PARTNERS GROUP</strong> is a multi-sector project development, engineering, procurement and consultancy company serving government institutions, businesses and private clients. We support clients from project planning and design through procurement, implementation, operations and ongoing maintenance.
+            </p>
+
+            <div class="about-tabs" role="tablist" aria-label="Mission, Vision, and Values">
+              <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="panel-mission" id="tab-mission" type="button" data-i18n="tab_mission">Our Mission</button>
+              <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-vision" id="tab-vision" type="button" data-i18n="tab_vision">Our Vision</button>
+              <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-values" id="tab-values" type="button" data-i18n="tab_values">Core Values</button>
+            </div>
+
+            <div class="tab-panels">
+              <div id="panel-mission" class="tab-panel active" role="tabpanel" aria-labelledby="tab-mission">
+                <p data-i18n="mission_text">To empower individuals, businesses, and institutions in Somalia with strategic advisory, seamless regulatory and legal facilitation, investor connectivity, and market-building solutions grounded in integrity and excellence.</p>
+              </div>
+              <div id="panel-vision" class="tab-panel" role="tabpanel" aria-labelledby="tab-vision" hidden>
+                <p data-i18n="vision_text">To be Somalia&rsquo;s most respected multidisciplinary business partners group &mdash; recognized for unlocking sustainable investment, strengthening institutional collaboration, and elevating local enterprises to regional and global standards.</p>
+              </div>
+              <div id="panel-values" class="tab-panel" role="tabpanel" aria-labelledby="tab-values" hidden>
+                <ul class="values-mini-list" data-i18n-html="values_list">
+                  <li><strong>Integrity &amp; Discretion:</strong> Handling every mandate with confidentiality and ethical rigor.</li>
+                  <li><strong>Institutional Rigor:</strong> Clear documentation, compliance accuracy, and disciplined follow-through.</li>
+                  <li><strong>Partnership Mindset:</strong> Measuring our success by the lasting growth of every client we serve.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="about-actions">
+              <a href="#services" class="btn btn-navy" data-i18n="about_cta_primary">View Our 10 Practices</a>
+              <a href="#contact" class="text-link"><span data-i18n="about_cta_secondary">Arrange an Introductory Meeting</span> <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== SERVICES ======================== -->
+    <section id="services" class="section section-alabaster">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="reveal">
+            <div class="eyebrow">
+              <span class="eyebrow-line"></span>
+              <span data-i18n="services_eyebrow">Our Services</span>
+            </div>
+            <h2 class="section-title" data-i18n-html="services_title">Ten Core Practices.<br />One Coordinated Partner.</h2>
+          </div>
+          <p class="section-header-desc reveal" data-i18n="services_desc">
+            HILAAC PARTNERS GROUP delivers multi-sector solutions individually or as integrated end-to-end project packages.
+          </p>
+        </div>
+
+        <!-- Category Filter Bar -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter services by practice area">
+          <button class="filter-btn active" type="button" data-filter="all"><span class="filter-label" data-i18n="filter_all">All Services</span> <span>10</span></button>
+          <button class="filter-btn" type="button" data-filter="infrastructure"><span class="filter-label" data-i18n="filter_infrastructure">Infrastructure</span> <span>03</span></button>
+          <button class="filter-btn" type="button" data-filter="development"><span class="filter-label" data-i18n="filter_development">Development</span> <span>03</span></button>
+          <button class="filter-btn" type="button" data-filter="technology"><span class="filter-label" data-i18n="filter_technology">Technology &amp; Operations</span> <span>03</span></button>
+          <button class="filter-btn" type="button" data-filter="consultancy"><span class="filter-label" data-i18n="filter_consultancy">Consultancy</span> <span>01</span></button>
+        </div>
+
+        <!-- 10 Service Cards Grid -->
+        <div class="services-grid" id="servicesGrid">
+          <!-- Service 1 -->
+          <article class="service-card reveal" data-category="infrastructure" data-service-id="1">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M3 17l6-6 4 4 8-8" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 7h4v4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <span class="service-num">01</span>
+            </div>
+            <span class="service-tag" data-i18n="srv_1_tag">Infrastructure</span>
+            <h3 class="service-title" data-i18n="srv_1_title">Construction &amp; Infrastructure</h3>
+            <p class="service-desc" data-i18n="srv_1_desc">Building construction, civil works, roads, utilities, engineering and infrastructure development.</p>
+            <div class="service-card-actions">
+              <button class="service-detail-btn" type="button" data-open-service="1"><span data-i18n="btn_view_scope">View Scope</span> <span aria-hidden="true">&rarr;</span></button>
+              <button class="service-inquire-btn" type="button" data-request-service="1" data-i18n="btn_inquire">Inquire</button>
+            </div>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="service-card reveal" data-category="infrastructure" data-service-id="2">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/><circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.75"/></svg>
+              </div>
+              <span class="service-num">02</span>
+            </div>
+            <span class="service-tag" data-i18n="srv_2_tag">Procurement</span>
+            <h3 class="service-title" data-i18n="srv_2_title">Procurement &amp; Supply</h3>
+            <p class="service-desc" data-i18n="srv_2_desc">Sourcing and supply of equipment, materials, technology, machinery and institutional requirements.</p>
+            <div class="service-card-actions">
+              <button class="service-detail-btn" type="button" data-open-service="2"><span data-i18n="btn_view_scope">View Scope</span> <span aria-hidden="true">&rarr;</span></button>
+              <button class="service-inquire-btn" type="button" data-request-service="2" data-i18n="btn_inquire">Inquire</button>
+            </div>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="service-card reveal" data-category="development" data-service-id="3">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M3 21h18M4 10h16M12 3l9 7H3l9-7zM6 10v11M10 10v11M14 10v11M18 10v11" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <span class="service-num">03</span>
+            </div>
+            <span class="service-tag" data-i18n="srv_3_tag">Institutional Development</span>
+            <h3 class="service-title" data-i18n="srv_3_title">Institutional &amp; Strategic Development</h3>
+            <p class="service-desc" data-i18n="srv_3_desc">Organizational development, strategic planning, business improvement and institutional strengthening.</p>
+            <div class="service-card-actions">
+              <button class="service-detail-btn" type="button" data-open-service="3"><span data-i18n="btn_view_scope">View Scope</span> <span aria-hidden="true">&rarr;</span></button>
+              <button class="service-inquire-btn" type="button" data-request-service="3" data-i18n="btn_inquire">Inquire</button>
+            </div>
+          </article>
+
+          <!-- Service 4 -->
+          <article class="service-card reveal" data-category="technology" data-service-id="4">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.75"/><path d="M8 21h8M12 18v3M7.5 13l2.5-3 3 2.5L16.5 8" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <span class="service-num">04</span>
+            </div>
+            <span class="service-tag" data-i18n="srv_4_tag">Technology</span>
+            <h3 class="service-title" data-i18n="srv_4_title">IT &amp; Digital Transformation</h3>
+            <p class="service-desc" data-i18n="srv_4_desc">Software and information systems, digital platforms, automation and technology integration.</p>
+            <div class="service-card-actions">
+              <button class="service-detail-btn" type="button" data-open-service="4"><span data-i18n="btn_view_scope">View Scope</span> <span aria-hidden="true">&rarr;</span></button>
+              <button class="service-inquire-btn" type="button" data-request-service="4" data-i18n="btn_inquire">Inquire</button>
+            </div>
+          </article>
+
+          <!-- Service 5 -->
+          <article class="service-card reveal" data-category="development" data-service-id="5">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/><path d="M14 2v6h6M9 14.5l2 2 4-4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <span class="service-num">05</span>
+            </div>
+            <span class="service-tag" data-i18n="srv_5_tag">Project Delivery</span>
+            <h3 class="service-title" data-i18n="srv_5_title">Project Management &amp; Implementation</h3>
+            <p class="service-desc" data-i18n="srv_5_desc">Project planning, coordination, supervision, delivery management and performance monitoring.</p>
+            <div class="service-card-actions">
+              <button class="service-detail-btn" type="button" data-open-service="5"><span data-i18n="btn_view_scope">View Scope</span> <span aria-hidden="true">&rarr;</span></button>
+              <button class="service-inquire-btn" type="button" data-request-service="5" data-i18n="btn_inquire">Inquire</button>
+            </div>
+          </article>
+
+          <!-- Service 6 -->
+          <article class="service-card reveal" data-category="technology" data-service-id="6">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 2l7 4v6c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6l7-4z" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/><path d="M9 12.2l2 2 4.2-4.2" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <span class="service-num">06</span>
+            </div>
+            <span class="service-tag" data-i18n="srv_6_tag">Operations</span>
+            <h3 class="service-title" data-i18n="srv_6_title">Facilities Management &amp; Maintenance</h3>
+            <p class="service-desc" data-i18n="srv_6_desc">Operation, maintenance and management of buildings, facilities, equipment and related services.</p>
+            <div class="service-card-actions">
+              <button class="service-detail-btn" type="button" data-open-service="6"><span data-i18n="btn_view_scope">View Scope</span> <span aria-hidden="true">&rarr;</span></button>
+              <button class="service-inquire-btn" type="button" data-request-service="6" data-i18n="btn_inquire">Inquire</button>
+            </div>
+          </article>
+
+          <!-- Service 7 -->
+          <article class="service-card reveal" data-category="development" data-service-id="7">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M18 8a3 3 0 0 0-3-3H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2l3 4h2l-1-4h4a3 3 0 0 0 3-3V8z" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/><path d="M18 8l3-2v12l-3-2" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/></svg>
+              </div>
+              <span class="service-num">07</span>
+            </div>
+            <span class="service-tag" data-i18n="srv_7_tag">Capacity Building</span>
+            <h3 class="service-title" data-i18n="srv_7_title">Training &amp; Capacity Building</h3>
+            <p class="service-desc" data-i18n="srv_7_desc">Professional training, technical skills development and institutional capacity-building programmes.</p>
+            <div class="service-card-actions">
+              <button class="service-detail-btn" type="button" data-open-service="7"><span data-i18n="btn_view_scope">View Scope</span> <span aria-hidden="true">&rarr;</span></button>
+              <button class="service-inquire-btn" type="button" data-request-service="7" data-i18n="btn_inquire">Inquire</button>
+            </div>
+          </article>
+
+          <!-- Service 8 -->
+          <article class="service-card reveal" data-category="infrastructure" data-service-id="8">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/><circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="1.75"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg>
+              </div>
+              <span class="service-num">08</span>
+            </div>
+            <span class="service-tag" data-i18n="srv_8_tag">Energy</span>
+            <h3 class="service-title" data-i18n="srv_8_title">Energy &amp; Renewable Solutions</h3>
+            <p class="service-desc" data-i18n="srv_8_desc">Energy projects, renewable energy systems and related technical services.</p>
+            <div class="service-card-actions">
+              <button class="service-detail-btn" type="button" data-open-service="8"><span data-i18n="btn_view_scope">View Scope</span> <span aria-hidden="true">&rarr;</span></button>
+              <button class="service-inquire-btn" type="button" data-request-service="8" data-i18n="btn_inquire">Inquire</button>
+            </div>
+          </article>
+
+          <!-- Service 9 -->
+          <article class="service-card reveal" data-category="technology" data-service-id="9">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-4.35 7-11V5l-7-3-7 3v5c0 6.65 7 11 7 11z" stroke="currentColor" stroke-width="1.75"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <span class="service-num">09</span>
+            </div>
+            <span class="service-tag" data-i18n="srv_9_tag">Social Development</span>
+            <h3 class="service-title" data-i18n="srv_9_title">Health, Education &amp; Social Development</h3>
+            <p class="service-desc" data-i18n="srv_9_desc">Project support and service solutions for health, education and community development initiatives.</p>
+            <div class="service-card-actions">
+              <button class="service-detail-btn" type="button" data-open-service="9"><span data-i18n="btn_view_scope">View Scope</span> <span aria-hidden="true">&rarr;</span></button>
+              <button class="service-inquire-btn" type="button" data-request-service="9" data-i18n="btn_inquire">Inquire</button>
+            </div>
+          </article>
+
+          <!-- Service 10 -->
+          <article class="service-card reveal" data-category="consultancy" data-service-id="10">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.75"/><path d="M7 8h10M7 12h6M7 16h8" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg>
+              </div>
+              <span class="service-num">10</span>
+            </div>
+            <span class="service-tag" data-i18n="srv_10_tag">Consultancy</span>
+            <h3 class="service-title" data-i18n="srv_10_title">Consultancy &amp; Business Solutions</h3>
+            <p class="service-desc" data-i18n="srv_10_desc">Feasibility studies, technical and management consultancy, business support and PPP advisory.</p>
+            <div class="service-card-actions">
+              <button class="service-detail-btn" type="button" data-open-service="10"><span data-i18n="btn_view_scope">View Scope</span> <span aria-hidden="true">&rarr;</span></button>
+              <button class="service-inquire-btn" type="button" data-request-service="10" data-i18n="btn_inquire">Inquire</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="services-note reveal">
+          <p><span data-i18n="services_note_text">Need a customized combination of advisory, licensing, investment, and promotion support?</span> <a href="#contact" data-i18n="services_note_link">Request a tailored engagement package &rarr;</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== WHY CHOOSE US ======================== -->
+    <section id="why-choose-us" class="section section-navy">
+      <div class="navy-pattern" aria-hidden="true"></div>
+      <div class="container">
+        <div class="why-grid">
+          <div class="why-left reveal">
+            <div class="eyebrow eyebrow-light">
+              <span class="eyebrow-line"></span>
+              <span data-i18n="why_eyebrow">Why Choose Us</span>
+            </div>
+            <h2 class="section-title section-title-light" data-i18n="why_title">Built for Decisions That Require Trust &amp; Precision</h2>
+            <p class="body-text body-text-light" data-i18n="why_lead">
+              Doing business successfully in Somalia demands a partner that combines strategic thinking with disciplined execution on the ground. Here is why organizations rely on Hilaac Partners Group.
+            </p>
+
+            <div class="why-image-wrap">
+              <img src="assets/why-architecture.jpg" alt="Modern glass and limestone headquarters facade reflecting golden sunset against deep navy sky" loading="lazy" />
+              <div class="why-image-caption">
+                <span data-i18n="why_caption_1">Institutional Standards</span>
+                <span class="dot"></span>
+                <span data-i18n="why_caption_2">Local Insight</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="why-right">
+            <div class="why-cards-grid">
+              <div class="why-card reveal">
+                <span class="why-index">01</span>
+                <h3 data-i18n="why_1_title">Deep Local Insight</h3>
+                <p data-i18n="why_1_desc">First-hand understanding of Somalia&rsquo;s business landscape, cultural nuances, emerging sectors, and commercial realities.</p>
+              </div>
+              <div class="why-card reveal">
+                <span class="why-index">02</span>
+                <h3 data-i18n="why_2_title">Single-Point Partner</h3>
+                <p data-i18n="why_2_desc">Strategy, marketing, licensing, legal authentication, government liaison, investor access, and training coordinated in one unified team.</p>
+              </div>
+              <div class="why-card reveal">
+                <span class="why-index">03</span>
+                <h3 data-i18n="why_3_title">Institutional Access</h3>
+                <p data-i18n="why_3_desc">Structured, professional bridging between private enterprises, national development initiatives, and relevant government bodies.</p>
+              </div>
+              <div class="why-card reveal">
+                <span class="why-index">04</span>
+                <h3 data-i18n="why_4_title">Compliance &amp; Discretion</h3>
+                <p data-i18n="why_4_desc">Every registration, notarization, and corporate file is managed accurately, transparently, and with strict confidentiality.</p>
+              </div>
+              <div class="why-card reveal">
+                <span class="why-index">05</span>
+                <h3 data-i18n="why_5_title">Investor-Ready Positioning</h3>
+                <p data-i18n="why_5_desc">We sharpen business plans, governance clarity, and market narratives so opportunities stand out to credible investors and partners.</p>
+              </div>
+              <div class="why-card reveal">
+                <span class="why-index">06</span>
+                <h3 data-i18n="why_6_title">Execution-Driven Results</h3>
+                <p data-i18n="why_6_desc">Beyond written reports, we remain hands-on from initial consultation through final approvals, launch, and customer service excellence.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4-Step Engagement Process -->
+        <div class="process-strip reveal">
+          <div class="process-header">
+            <span class="process-kicker" data-i18n="process_kicker">How We Work</span>
+            <h3 data-i18n="process_title">A Clear, Structured Engagement Path</h3>
+          </div>
+          <div class="process-steps">
+            <div class="process-step">
+              <span class="step-badge" data-i18n="step_1_badge">Step 01</span>
+              <h4 data-i18n="step_1_title">Discovery Consultation</h4>
+              <p data-i18n="step_1_desc">We listen closely to your goals, current challenges, timelines, and target market requirements.</p>
+            </div>
+            <div class="process-step">
+              <span class="step-badge" data-i18n="step_2_badge">Step 02</span>
+              <h4 data-i18n="step_2_title">Tailored Strategy</h4>
+              <p data-i18n="step_2_desc">We map clear deliverables, regulatory steps, stakeholder pathways, and commercial milestones.</p>
+            </div>
+            <div class="process-step">
+              <span class="step-badge" data-i18n="step_3_badge">Step 03</span>
+              <h4 data-i18n="step_3_title">Coordinated Execution</h4>
+              <p data-i18n="step_3_desc">Our specialists drive documentation, institutional follow-up, campaigns, introductions, or training.</p>
+            </div>
+            <div class="process-step">
+              <span class="step-badge" data-i18n="step_4_badge">Step 04</span>
+              <h4 data-i18n="step_4_title">Long-Term Growth</h4>
+              <p data-i18n="step_4_desc">We review outcomes and stay available as your ongoing advisory partner as your enterprise scales.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== CTA BANNER ======================== -->
+    <section class="cta-banner">
+      <div class="container cta-banner-inner reveal">
+        <div>
+          <span class="cta-kicker" data-i18n="cta_kicker">Ready to Move Forward?</span>
+          <h2 data-i18n="cta_title">Let&rsquo;s Turn Your Next Business Milestone Into Reality.</h2>
+          <p data-i18n="cta_desc">Connect with Hilaac Partners Group for a confidential consultation on licensing, investment, strategy, government facilitation, or growth.</p>
+        </div>
+        <div class="cta-banner-actions">
+          <a href="#contact" class="btn btn-gold btn-lg" data-i18n="cta_primary">Book a Consultation</a>
+          <a href="#services" class="btn btn-outline-light btn-lg" data-i18n="cta_secondary">Review All Services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== CONTACT ======================== -->
+    <section id="contact" class="section section-white">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="eyebrow">
+              <span class="eyebrow-line"></span>
+              <span data-i18n="contact_eyebrow">Contact Us</span>
+            </div>
+            <h2 class="section-title" data-i18n="contact_title">Start a Conversation With Our Team</h2>
+            <p class="body-text" data-i18n="contact_lead">
+              Whether you are establishing a business in Somalia, seeking strategic partners, facilitating official documentation, or elevating your team&rsquo;s service quality, we are ready to assist.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="1.75"/><circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.75"/></svg>
+                </div>
+                <div>
+                  <span class="contact-label" data-i18n="contact_loc_label">Office Location</span>
+                  <p class="contact-value" id="officeAddress">Mogadishu, Somalia</p>
+                  <span class="contact-hint" data-i18n="contact_loc_hint">Serving clients nationwide across Somalia &amp; East Africa</span>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="1.75"/><path d="M22 6l-10 7L2 6" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/></svg>
+                </div>
+                <div class="contact-value-row">
+                  <div>
+                    <span class="contact-label" data-i18n="contact_email_label">Email Address</span>
+                    <a class="contact-value contact-link" id="officeEmail" href="mailto:info@hilaacpartners.so">info@hilaacpartners.so</a>
+                  </div>
+                  <button type="button" class="copy-btn" data-copy="info@hilaacpartners.so" aria-label="Copy email address" data-i18n="btn_copy">Copy</button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="1.75"/></svg>
+                </div>
+                <div class="contact-value-row">
+                  <div>
+                    <span class="contact-label" data-i18n="contact_phone_label">Phone &amp; WhatsApp</span>
+                    <a class="contact-value contact-link" id="officePhone" href="tel:+252683722500">+252 68 372 2500</a>
+                  </div>
+                  <button type="button" class="copy-btn" data-copy="+252683722500" aria-label="Copy phone number" data-i18n="btn_copy">Copy</button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.75"/><path d="M12 7v5l3.5 2" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <div>
+                  <span class="contact-label" data-i18n="contact_hours_label">Business Hours</span>
+                  <p class="contact-value" data-i18n="contact_hours_val">Sunday &ndash; Thursday: 8:00 AM &ndash; 5:00 PM EAT</p>
+                  <span class="contact-hint" data-i18n="contact_hours_hint">Consultations available in person, by phone, or virtually</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="direct-whatsapp">
+              <a href="https://wa.me/252683722500?text=Hello%20Hilaac%20Partners%20Group%2C%20I%20would%20like%20to%20schedule%20a%20business%20consultation." target="_blank" rel="noopener noreferrer" class="btn btn-navy btn-block">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span data-i18n="btn_whatsapp">Chat Directly on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap reveal">
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="form-header">
+                <h3 data-i18n="form_title">Request a Consultation</h3>
+                <p data-i18n="form_subtitle">Complete the form below and specify the service you require.</p>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fullName"><span data-i18n="form_name_lbl">Full Name</span> <span class="req">*</span></label>
+                  <input type="text" id="fullName" name="fullName" placeholder="e.g. Mohamed Ahmed" data-i18n-placeholder="form_name_ph" required />
+                  <span class="field-error" id="err-fullName"></span>
+                </div>
+                <div class="form-group">
+                  <label for="company" data-i18n="form_company_lbl">Company / Organization</label>
+                  <input type="text" id="company" name="company" placeholder="Optional" data-i18n-placeholder="form_company_ph" />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="email"><span data-i18n="form_email_lbl">Email Address</span> <span class="req">*</span></label>
+                  <input type="email" id="email" name="email" placeholder="you@company.com" data-i18n-placeholder="form_email_ph" required />
+                  <span class="field-error" id="err-email"></span>
+                </div>
+                <div class="form-group">
+                  <label for="phone"><span data-i18n="form_phone_lbl">Phone / WhatsApp</span> <span class="req">*</span></label>
+                  <input type="tel" id="phone" name="phone" placeholder="+252 68 ..." data-i18n-placeholder="form_phone_ph" required />
+                  <span class="field-error" id="err-phone"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="serviceSelect"><span data-i18n="form_service_lbl">Service of Interest</span> <span class="req">*</span></label>
+                <select id="serviceSelect" name="service" required>
+                  <option value="" data-i18n="opt_default">Select a service...</option>
+                  <option value="Construction & Infrastructure" data-i18n="opt_1">1. Construction &amp; Infrastructure</option>
+                  <option value="Procurement & Supply" data-i18n="opt_2">2. Procurement &amp; Supply</option>
+                  <option value="Institutional & Strategic Development" data-i18n="opt_3">3. Institutional &amp; Strategic Development</option>
+                  <option value="IT & Digital Transformation" data-i18n="opt_4">4. IT &amp; Digital Transformation</option>
+                  <option value="Project Management & Implementation" data-i18n="opt_5">5. Project Management &amp; Implementation</option>
+                  <option value="Facilities Management & Maintenance" data-i18n="opt_6">6. Facilities Management &amp; Maintenance</option>
+                  <option value="Training & Capacity Building" data-i18n="opt_7">7. Training &amp; Capacity Building</option>
+                  <option value="Energy & Renewable Solutions" data-i18n="opt_8">8. Energy &amp; Renewable Solutions</option>
+                  <option value="Health, Education & Social Development" data-i18n="opt_9">9. Health, Education &amp; Social Development</option>
+                  <option value="Consultancy & Business Solutions" data-i18n="opt_10">10. Consultancy &amp; Business Solutions</option>
+                  <option value="Multiple Services / Custom Advisory" data-i18n="opt_custom">Multiple Services / Custom Advisory</option>
+                </select>
+                <span class="field-error" id="err-service"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="message"><span data-i18n="form_msg_lbl">How Can We Help?</span> <span class="req">*</span></label>
+                <textarea id="message" name="message" rows="4" placeholder="Briefly describe your business goals, timeline, or specific support required..." data-i18n-placeholder="form_msg_ph" required></textarea>
+                <span class="field-error" id="err-message"></span>
+              </div>
+
+              <button type="submit" class="btn btn-gold btn-lg btn-block">
+                <span data-i18n="form_submit">Submit Inquiry</span>
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M18.333 1.667 9.167 10.833M18.333 1.667l-5.833 16.666-3.333-7.5-7.5-3.333 16.666-5.833z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+
+              <p class="form-privacy" data-i18n="form_privacy">All inquiries are treated with strict confidentiality.</p>
+            </form>
+
+            <!-- Confirmation State -->
+            <div id="formSuccess" class="form-success" hidden>
+              <div class="success-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <h3 data-i18n="success_title">Inquiry Ready to Send</h3>
+              <p id="successSummary">Thank you! Your consultation request has been prepared.</p>
+              <div class="success-ref"><span data-i18n="success_ref_lbl">Reference ID:</span> <strong id="refId">HPG-0000</strong></div>
+              <div class="success-actions">
+                <a id="mailtoFallback" href="#" class="btn btn-gold" data-i18n="success_email_btn">Open in Email Client</a>
+                <a id="whatsappFallback" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-navy" data-i18n="success_wa_btn">Send via WhatsApp</a>
+              </div>
+              <button type="button" id="resetFormBtn" class="text-link" data-i18n="success_reset_btn">Submit Another Inquiry</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand brand-footer">
+            <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <rect x="2" y="2" width="60" height="60" rx="12" fill="#0B2545" stroke="#38BDF8" stroke-width="2"/>
+              <path d="M32 10L34.3 17.7L42 20L34.3 22.3L32 30L29.7 22.3L22 20L29.7 17.7L32 10Z" fill="#38BDF8"/>
+              <path d="M18 30V50H23.5V41.8H40.5V50H46V30H40.5V37.2H23.5V30H18Z" fill="#FFFFFF"/>
+              <rect x="23.5" y="37.2" width="17" height="4.6" fill="#0EA5E9"/>
+            </svg>
+            <div class="brand-text">
+              <span class="brand-name">HILAAC</span>
+              <span class="brand-sub">PARTNERS GROUP</span>
+            </div>
+          </a>
+          <p class="footer-about" data-i18n="footer_about">
+            Multi-sector project development, engineering, procurement and consultancy &mdash; supporting institutions, businesses and communities from planning through delivery and maintenance.
+          </p>
+          <div class="footer-socials" aria-label="Social media and email links">
+            <a href="#contact" data-social="linkedin" aria-label="LinkedIn" title="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            </a>
+            <a href="#contact" data-social="x" aria-label="X / Twitter" title="X">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#contact" data-social="facebook" aria-label="Facebook" title="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+            </a>
+            <a href="#contact" data-social="instagram" aria-label="Instagram" title="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg>
+            </a>
+            <a href="mailto:info@hilaacpartners.so" data-social="email" aria-label="Email Hilaac Partners Group" title="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_nav_title">Navigation</h4>
+          <ul>
+            <li><a href="#home" data-i18n="nav_home">Home</a></li>
+            <li><a href="#about" data-i18n="nav_about">About Us</a></li>
+            <li><a href="#services" data-i18n="nav_services">Our Services</a></li>
+            <li><a href="#why-choose-us" data-i18n="nav_why">Why Choose Us</a></li>
+            <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-col-services">
+          <h4 data-i18n="footer_srv_title">Core Practices</h4>
+          <ul>
+            <li><a href="#services" data-open-service="1" data-i18n="srv_1_short">Construction &amp; Infrastructure</a></li>
+            <li><a href="#services" data-open-service="2" data-i18n="srv_2_short">Procurement &amp; Supply</a></li>
+            <li><a href="#services" data-open-service="3" data-i18n="srv_3_short">Institutional &amp; Strategic Development</a></li>
+            <li><a href="#services" data-open-service="4" data-i18n="srv_4_short">IT &amp; Digital Transformation</a></li>
+            <li><a href="#services" data-open-service="5" data-i18n="srv_5_short">Project Management &amp; Implementation</a></li>
+            <li><a href="#services" data-open-service="6" data-i18n="srv_6_short">Facilities Management &amp; Maintenance</a></li>
+            <li><a href="#services" data-open-service="7" data-i18n="srv_7_short">Training &amp; Capacity Building</a></li>
+            <li><a href="#services" data-open-service="8" data-i18n="srv_8_short">Energy &amp; Renewable Solutions</a></li>
+            <li><a href="#services" data-open-service="9" data-i18n="srv_9_short">Health, Education &amp; Social Development</a></li>
+            <li><a href="#services" data-open-service="10" data-i18n="srv_10_short">Consultancy &amp; Business Solutions</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_contact_title">Get in Touch</h4>
+          <ul class="footer-contact-list">
+            <li><strong data-i18n="footer_loc_lbl">Location:</strong> <span id="footerLocation">Mogadishu, Somalia</span></li>
+            <li><strong data-i18n="footer_email_lbl">Email:</strong> <a href="mailto:info@hilaacpartners.so" id="footerEmail">info@hilaacpartners.so</a></li>
+            <li><strong data-i18n="footer_phone_lbl">Phone:</strong> <a href="tel:+252683722500" id="footerPhone">+252 68 372 2500</a></li>
+            <li><strong data-i18n="footer_hours_lbl">Hours:</strong> <span data-i18n="footer_hours_val">Sun&ndash;Thu, 8 AM &ndash; 5 PM EAT</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> Hilaac Partners Group. <span data-i18n="footer_rights">All rights reserved.</span></p>
+        <p class="footer-tagline" data-i18n="footer_tagline">Somalia &bull; Integrity &bull; Strategy &bull; Growth</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================== SERVICE DETAIL MODAL ======================== -->
+  <div class="modal-backdrop" id="serviceModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close service details">&times;</button>
+      <div class="modal-meta">
+        <span class="modal-num" id="modalNum">01</span>
+        <span class="modal-tag" id="modalTag">Growth &amp; Market</span>
+      </div>
+      <h3 class="modal-title" id="modalTitle">Service Title</h3>
+      <p class="modal-desc" id="modalDesc">Service description</p>
+      <div class="modal-divider"></div>
+      <div class="modal-section">
+        <h4 data-i18n="modal_focus_title">Key Focus Areas &amp; Support</h4>
+        <ul class="modal-list" id="modalDeliverables"></ul>
+      </div>
+      <div class="modal-section modal-ideal">
+        <h4 data-i18n="modal_ideal_title">Ideal For</h4>
+        <p id="modalIdealFor"></p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-gold btn-lg" id="modalRequestBtn" data-i18n="modal_request_btn">Request This Service</button>
+        <button type="button" class="btn btn-outline-navy" id="modalDismissBtn" data-i18n="modal_close_btn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Back to top -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top" hidden>
+    <svg viewBox="0 0 20 20" fill="none"><path d="M10 15.833V4.167m0 0L5 9.167m5-5 5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
